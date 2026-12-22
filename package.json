@@ -1,0 +1,1 @@
+{"name":"atom-lab","version":"1.0.0","description":"Periodic table, molar mass, equation balancer, pH, dilution, gas law and element quiz","license":"MIT","scripts":{"test":"node tests/run.js","build":"python build.py"}}

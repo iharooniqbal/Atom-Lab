@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atom Lab: periodic table, molar mass, equation balancer and chemistry calculators</title>
+<meta name="description" content="An interactive periodic table, molar mass calculator, chemical equation balancer, pH and dilution calculators, gas law solver and element quiz. Works offline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Exo+2:wght@600;700;800&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("atomlab:theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="logo" href="#/">Atom<span>Lab</span></a>
+<nav class="nav" aria-label="Main"><a href="#/table" data-r="table" aria-current="true">Periodic table</a><a href="#/mass" data-r="mass" aria-current="false">Molar mass</a><a href="#/balance" data-r="balance" aria-current="false">Balance</a><a href="#/solutions" data-r="solutions" aria-current="false">pH and solutions</a><a href="#/gas" data-r="gas" aria-current="false">Gas law</a><a href="#/quiz" data-r="quiz" aria-current="false">Quiz</a></nav>
+<button class="btn sm" id="tg" type="button" aria-label="Switch light and dark theme">Theme</button></header>
+<main id="app"></main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/util.js"></script>
+<script src="js/fractions.js"></script>
+<script src="js/elements-data.js"></script>
+<script src="js/elements.js"></script>
+<script src="js/config.js"></script>
+<script src="js/formula.js"></script>
+<script src="js/balance.js"></script>
+<script src="js/solutions.js"></script>
+<script src="js/gas.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/views.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
